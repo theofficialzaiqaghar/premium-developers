@@ -1,0 +1,226 @@
+{
+  "pages": 56,
+  "by_status": {
+    "NEEDS IMPROVEMENT": 2,
+    "GOOD": 4,
+    "EXCELLENT": 50
+  },
+  "www_canonical": 0,
+  "missing_schema": 4,
+  "missing_desc": 0,
+  "avg_score": 95,
+  "lowest": [
+    {
+      "score": 70,
+      "status": "NEEDS IMPROVEMENT",
+      "url": "https://premiumdevelopers.co/work/the-lynx-med-spa.html",
+      "issues": "Title long (71); Meta description long (168); Images missing/empty alt: 1/2; Thin content (~144 words); Work page may overlap case-studies URLs"
+    },
+    {
+      "score": 74,
+      "status": "NEEDS IMPROVEMENT",
+      "url": "https://premiumdevelopers.co/work/regenerative-wellness-nc.html",
+      "issues": "Title long (79); Images missing/empty alt: 1/2; Thin content (~106 words); Work page may overlap case-studies URLs"
+    },
+    {
+      "score": 78,
+      "status": "GOOD",
+      "url": "https://premiumdevelopers.co/blog/article.html",
+      "issues": "Missing og:title; Likely template/orphan blog article.html"
+    },
+    {
+      "score": 79,
+      "status": "GOOD",
+      "url": "https://premiumdevelopers.co/work/top-dog-waste.html",
+      "issues": "Images missing/empty alt: 1/2; Thin content (~103 words); Work page may overlap case-studies URLs"
+    },
+    {
+      "score": 84,
+      "status": "GOOD",
+      "url": "https://premiumdevelopers.co/sitemap/",
+      "issues": "Title short (29); No JSON-LD schema; Missing og:title"
+    },
+    {
+      "score": 89,
+      "status": "GOOD",
+      "url": "https://premiumdevelopers.co/special-offer/",
+      "issues": "Title long (68); No JSON-LD schema"
+    },
+    {
+      "score": 90,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/services/divi-development.html",
+      "issues": "Duplicate Divi URL (redirects to /divi-development/)"
+    },
+    {
+      "score": 91,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/case-studies/the-resumer/",
+      "issues": "Title long (79); Meta description long (202)"
+    },
+    {
+      "score": 92,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/about",
+      "issues": "Images missing/empty alt: 4/6"
+    },
+    {
+      "score": 94,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/privacy-policy.html",
+      "issues": "No JSON-LD schema"
+    },
+    {
+      "score": 94,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/terms-and-conditions.html",
+      "issues": "No JSON-LD schema"
+    },
+    {
+      "score": 95,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/blog/divi-vs-elementor/",
+      "issues": "Title long (87)"
+    },
+    {
+      "score": 95,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/blog/divi-website-cost-uk/",
+      "issues": "Title long (87)"
+    },
+    {
+      "score": 95,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/blog/divi-website-redesign/",
+      "issues": "Title long (94)"
+    },
+    {
+      "score": 95,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/blog/divi-woocommerce-website/",
+      "issues": "Title long (96)"
+    },
+    {
+      "score": 95,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/blog/elementor-website-design-mistakes/",
+      "issues": "Title long (68)"
+    },
+    {
+      "score": 95,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/blog/small-business-website-features/",
+      "issues": "Title long (77)"
+    },
+    {
+      "score": 95,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/blog/speed-up-divi-website/",
+      "issues": "Title long (88)"
+    },
+    {
+      "score": 95,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/blog/woocommerce-developer-uk/",
+      "issues": "Title long (74)"
+    },
+    {
+      "score": 95,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/blog/woocommerce-vs-shopify-2027/",
+      "issues": "Title long (69)"
+    }
+  ],
+  "highest": [
+    {
+      "score": 100,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/",
+      "title": "WordPress Development Company UK | Premium Developers"
+    },
+    {
+      "score": 100,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/blog/",
+      "title": "Blog | Insights &amp; Ideas | Premium Developers"
+    },
+    {
+      "score": 100,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/blog/future-of-business-websites-2027/",
+      "title": "Future of Business Websites in 2027 | Premium Developers Blog"
+    },
+    {
+      "score": 100,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/blog/how-to-speed-up-wordpress-website/",
+      "title": "How to Speed Up a WordPress Website | Practical Guide"
+    },
+    {
+      "score": 100,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/blog/improve-woocommerce-checkout/",
+      "title": "WooCommerce Checkout Optimisation Guide | Premium Developers Blog"
+    },
+    {
+      "score": 100,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/blog/signs-your-business-website-needs-redesign/",
+      "title": "Business Website Redesign — 10 Signs | Premium Developers Blog"
+    },
+    {
+      "score": 100,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/blog/woocommerce-vs-shopify-uk/",
+      "title": "WooCommerce vs Shopify UK: Which Platform Wins?"
+    },
+    {
+      "score": 100,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/blog/woocommerce-website-development-guide/",
+      "title": "WooCommerce Store Checklist: Features Every UK Shop Needs"
+    },
+    {
+      "score": 100,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/blog/wordpress-website-cost-uk-2027/",
+      "title": "WordPress Website Cost UK (2027 Guide) | Premium Developers Blog"
+    },
+    {
+      "score": 100,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/blog/wordpress-website-cost-uk/",
+      "title": "WordPress Website Cost UK (2026 Guide) | Premium Developers Blog"
+    },
+    {
+      "score": 100,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/case-studies/",
+      "title": "Case Studies | Premium Developers"
+    },
+    {
+      "score": 100,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/contact",
+      "title": "Contact WordPress Developers UK | Premium Developers"
+    },
+    {
+      "score": 100,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/services/ai-image-generation.html",
+      "title": "AI Image Generation for Marketing | Premium Developers"
+    },
+    {
+      "score": 100,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/services/custom-apps.html",
+      "title": "Custom App Development | Premium Developers"
+    },
+    {
+      "score": 100,
+      "status": "EXCELLENT",
+      "url": "https://premiumdevelopers.co/services/custom-development.html",
+      "title": "Custom WordPress Development Services | Premium Developers"
+    }
+  ]
+}
